@@ -1,0 +1,4 @@
+file in write mode.....hi! I am penguin.I am 1 yr old.
+file in append mode.....
+I am a penguin. I am 1 yr old.hy everyone
+welcome to codingal

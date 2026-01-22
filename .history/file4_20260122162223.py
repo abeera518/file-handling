@@ -1,0 +1,3 @@
+firstfile = input("Enter the name of the first file: ")
+secondfile = input("Enter the name of the second file: ")
+f1
